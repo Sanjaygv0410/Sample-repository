@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0b1019">
+    <meta name="description" content="Guardian X is a personal safety app demo with emergency contacts, location tools, and practical safety guidance.">
+    <title>Guardian X — Your Safety. Our Priority.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Main navigation">
+        <a class="brand" href="#home" data-navigate="home" aria-label="Guardian X home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32"><path d="M16 3 27 7v8c0 7.1-4.6 12.2-11 14C9.6 27.2 5 22.1 5 15V7l11-4Z"/><path d="m11.5 15.7 3 3 6.2-6.2"/></svg>
+          </span>
+          <span class="brand-name">guardian<span> x</span></span>
+        </a>
+        <div class="demo-pill"><span></span> DEMO ENVIRONMENT</div>
+        <nav class="side-links">
+          <button class="nav-link active" data-navigate="home"><span class="nav-icon">⌂</span>Overview</button>
+          <button class="nav-link" data-navigate="map"><span class="nav-icon">⌖</span>Live location</button>
+          <button class="nav-link" data-navigate="assistant"><span class="nav-icon">✳</span>Safety assistant</button>
+          <button class="nav-link" data-navigate="contacts"><span class="nav-icon">♡</span>Trusted contacts</button>
+          <button class="nav-link" data-navigate="nearby"><span class="nav-icon">⊙</span>Nearby help</button>
+        </nav>
+        <div class="sidebar-bottom">
+          <div class="sidebar-note">
+            <span class="note-icon">i</span>
+            <p>Demo mode is on.<br><strong>No alerts or calls are sent.</strong></p>
+          </div>
+          <button class="nav-link profile-nav" data-navigate="profile"><span class="nav-icon">◉</span>Profile & settings</button>
+          <div class="sidebar-user">
+            <span class="avatar">SV</span>
+            <span><strong>Sanjay Verma</strong><small>Demo account</small></span>
+            <span class="user-menu-dot" aria-hidden="true">···</span>
+          </div>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <header class="topbar">
+          <div class="mobile-brand">
+            <span class="brand-mark small" aria-hidden="true">
+              <svg viewBox="0 0 32 32"><path d="M16 3 27 7v8c0 7.1-4.6 12.2-11 14C9.6 27.2 5 22.1 5 15V7l11-4Z"/><path d="m11.5 15.7 3 3 6.2-6.2"/></svg>
+            </span>
+            <span class="brand-name">guardian<span> x</span></span>
+          </div>
+          <div class="topbar-breadcrumb"><span>Personal safety</span><span class="breadcrumb-divider">/</span><strong id="page-label">Overview</strong></div>
+          <div class="topbar-actions">
+            <span class="demo-top-label"><span></span> Demo mode</span>
+            <button class="icon-button notification-button" aria-label="Notifications" data-action="notifications">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9ZM10 21h4"/></svg>
+              <i></i>
+            </button>
+            <button class="top-avatar" data-navigate="profile" aria-label="Open profile">SV</button>
+          </div>
+        </header>
+
+        <div class="view-container">
+          <section class="view active" data-view="home" aria-labelledby="home-heading">
+            <div class="welcome-row">
+              <div>
+                <p class="eyebrow" id="current-date"></p>
+                <h1 id="home-heading">Stay safe, Sanjay<span>.</span></h1>
+                <p class="welcome-copy">Your personal safety, all in one place.</p>
+              </div>
+              <div class="status-chip"><span class="status-dot"></span><span><strong>You're all set</strong><small>Safety tools are ready</small></span></div>
+            </div>
+
+            <div class="dashboard-grid">
+              <article class="sos-card">
+                <div class="sos-card-copy">
+                  <span class="sos-overline"><span class="pulse-dot"></span> HERE WHEN YOU NEED IT</span>
+                  <h2>Your safety<br>comes first.</h2>
+                  <p>Open the SOS screen to start a simulated countdown.</p>
+                </div>
+                <button class="sos-button" data-action="open-sos" aria-label="Open SOS emergency screen">
+                  <span class="sos-button-ring"></span>
+                  <span class="sos-button-inner"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 21 7v5c0 5.4-3.6 9.1-9 10-5.4-.9-9-4.6-9-10V7l9-4Z"/><path d="M12 8v5m0 3h.01"/></svg><strong>SOS</strong><small>GET HELP</small></span>
+                </button>
+                <div class="sos-card-foot"><span class="lock-icon">⌑</span> DEMO ONLY <span class="foot-divider"></span> No emergency services contacted</div>
+              </article>
+
+              <article class="location-card card">
+                <div class="card-heading">
+                  <div><p class="eyebrow">YOUR LOCATION</p><h3 id="home-location-title">Connaught Place</h3></div>
+                  <button class="text-action" data-navigate="map">View map <span>↗</span></button>
+                </div>
+                <div class="map-preview" aria-label="Illustrative map preview">
+                  <div class="map-grid-lines"></div>
+                  <div class="map-road road-one"></div><div class="map-road road-two"></div><div class="map-road road-three"></div>
+                  <div class="map-block block-one"></div><div class="map-block block-two"></div><div class="map-block block-three"></div>
+                  <div class="map-label map-label-one">RAJIV CHOWK</div><div class="map-label map-label-two">CONNAUGHT PLACE</div>
+                  <span class="map-pin"><span></span></span>
+                  <span class="map-preview-tag"><i></i><span id="home-map-label">Sample location</span></span>
+                  <span class="map-attribution">Illustrative · OSM</span>
+                </div>
+                <div class="location-meta">
+                  <span class="location-pin-icon">⌖</span>
+                  <span><strong id="home-location-address">New Delhi, India</strong><small id="home-location-coords">Sample coordinates · 28.6315° N, 77.2167° E</small></span>
+                  <button class="round-arrow" data-navigate="map" aria-label="Open location details">↗</button>
+                </div>
+              </article>
+
+              <div class="quick-actions">
+                <button class="quick-card" data-action="share-location">
+                  <span class="quick-icon blue-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.7 10.7 6.6-4.4m-6.6 9 6.6 4.1"/></svg></span>
+                  <span><strong>Share location</strong><small>Share a one-time pin</small></span><span class="quick-chevron">›</span>
+                </button>
+                <button class="quick-card" data-navigate="contacts">
+                  <span class="quick-icon violet-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2m7-10a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm8-3a4 4 0 0 1 0 8m5 5v-2a4 4 0 0 0-3-3.87"/></svg></span>
+                  <span><strong>Trusted contacts</strong><small><span id="contact-count-home">3</span> people in your circle</small></span><span class="quick-chevron">›</span>
+                </button>
+                <button class="quick-card" data-navigate="assistant">
+                  <span class="quick-icon teal-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v2m0 14v2M3 12h2m14 0h2M5.64 5.64l1.42 1.42m9.88 9.88 1.42 1.42m0-12.72-1.42 1.42m-9.88 9.88-1.42 1.42"/><circle cx="12" cy="12" r="5"/></svg></span>
+                  <span><strong>Safety assistant</strong><small>Practical guidance, anytime</small></span><span class="quick-chevron">›</span>
+                </button>
+                <button class="quick-card" data-navigate="nearby">
+                  <span class="quick-icon orange-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+                  <span><strong>Nearby help</strong><small>Explore demo listings</small></span><span class="quick-chevron">›</span>
+                </button>
+              </div>
+
+              <article class="activity-card card">
+                <div class="card-heading"><div><p class="eyebrow">YOUR TIMELINE</p><h3>Recent activity</h3></div><button class="text-action" data-action="all-activity">See all <span>↗</span></button></div>
+                <div class="activity-list">
+                  <div class="activity-item"><span class="activity-icon activity-blue">⌖</span><span><strong>Location checked</strong><small>Sample location · demo data</small></span><time>10:42 AM</time></div>
+                  <div class="activity-item"><span class="activity-icon activity-violet">♡</span><span><strong>Safety check-in completed</strong><small>Everything is marked safe</small></span><time>Yesterday</time></div>
+                  <div class="activity-item"><span class="activity-icon activity-teal">✳</span><span><strong>Assistant conversation</strong><small>Planning a safer commute</small></span><time>Dec 8</time></div>
+                </div>
+                <p class="demo-footnote">Sample activity for demonstration — not a record of real events.</p>
+              </article>
+            </div>
+          </section>
+
+          <section class="view" data-view="sos" aria-labelledby="sos-heading">
+            <div class="page-heading"><button class="back-button" data-navigate="home" aria-label="Back to overview">←</button><div><p class="eyebrow">EMERGENCY MODE</p><h1 id="sos-heading">SOS assistance</h1></div></div>
+            <div class="sos-page-grid">
+              <article class="sos-emergency-panel card">
+                <div class="emergency-alert-strip"><span>DEMO ENVIRONMENT</span><span>NO REAL ALERTS</span></div>
+                <div class="emergency-center" id="sos-idle">
+                  <span class="emergency-shield"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 21 7v5c0 5.4-3.6 9.1-9 10-5.4-.9-9-4.6-9-10V7l9-4Z"/><path d="M12 8v5m0 3h.01"/></svg></span>
+                  <p class="eyebrow">YOU'RE IN CONTROL</p>
+                  <h2 id="sos-status-title">Need help?</h2>
+                  <p id="sos-status-copy">Start a simulated SOS to preview the emergency flow. Nothing is sent to contacts or emergency services.</p>
+                  <div class="countdown-wrap" id="countdown-wrap" hidden><span>SIMULATED COUNTDOWN</span><strong id="countdown-number">5</strong><small>Cancel any time</small></div>
+                  <button class="primary-button emergency-button" id="sos-start-button" data-action="start-sos"><span class="button-alert-icon">!</span> Start demo SOS</button>
+                  <button class="secondary-button cancel-button" id="sos-cancel-button" data-action="cancel-sos" hidden>Cancel countdown</button>
+                </div>
+                <div class="emergency-confirmed" id="sos-confirmed" hidden>
+                  <span class="confirmed-icon">✓</span><p class="eyebrow">DEMO FLOW COMPLETE</p>
+                  <h2>Simulated SOS activated</h2>
+                  <p>This is a demonstration only. No messages, calls, or emergency dispatch have been made.</p>
+                  <div class="demo-alert-status"><span class="status-dot"></span><span><strong>Demo status</strong><small>Preview only · nothing sent</small></span></div>
+                  <button class="secondary-button" data-action="end-sos">End demo</button>
+                </div>
+                <div class="sos-panel-footer"><span>ⓘ</span> If you are in immediate danger, contact your local emergency services directly.</div>
+              </article>
+              <div class="sos-side-stack">
+                <article class="card emergency-detail-card"><p class="eyebrow">CURRENT LOCATION</p><div class="detail-line"><span class="detail-icon">⌖</span><span><strong id="sos-location-title">Connaught Place, New Delhi</strong><small id="sos-location-coordinate">Sample coordinates · 28.6315° N, 77.2167° E</small></span></div><button class="text-action" data-navigate="map">Location details <span>↗</span></button></article>
+                <article class="card emergency-detail-card"><p class="eyebrow">TRUSTED CONTACTS</p><div id="sos-contact-list"></div><button class="text-action" data-navigate="contacts">Manage contacts <span>↗</span></button></article>
+              </div>
+            </div>
+          </section>
+
+          <section class="view" data-view="map" aria-labelledby="map-heading">
+            <div class="page-heading"><div><p class="eyebrow">LOCATION TOOLS</p><h1 id="map-heading">Live location</h1><p class="page-subtitle">A one-time location check — no background tracking.</p></div><span class="status-chip compact-status"><span class="status-dot muted-dot"></span><span><strong id="location-share-status">Sharing is off</strong><small>Only shared when you choose</small></span></span></div>
+            <div class="map-page-grid">
+              <article class="card large-map-card">
+                <div class="map-card-head"><div><p class="eyebrow">MAP PREVIEW</p><h3 id="map-place-title">Connaught Place, New Delhi</h3></div><span class="map-demo-badge"><span></span><span id="map-source-label">SAMPLE LOCATION</span></span></div>
+                <div class="map-embed-wrap">
+                  <iframe id="osm-map" title="OpenStreetMap location map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.openstreetmap.org/export/embed.html?bbox=77.2067%2C28.6267%2C77.2267%2C28.6367&amp;layer=mapnik&amp;marker=28.6315%2C77.2167"></iframe>
+                  <div class="map-embed-note" id="map-embed-note">Sample coordinates shown · Map provided by OpenStreetMap</div>
+                </div>
+                <div class="map-coordinate-row"><div><span class="coordinate-icon">⌖</span><span><small>LATITUDE</small><strong id="latitude-value">28.6315° N</strong></span></div><div><span class="coordinate-icon">⌖</span><span><small>LONGITUDE</small><strong id="longitude-value">77.2167° E</strong></span></div><button class="icon-button copy-button" data-action="copy-coordinates" aria-label="Copy coordinates"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg></button></div>
+              </article>
+              <aside class="map-side-column">
+                <article class="card location-action-card"><p class="eyebrow">LOCATION ACCESS</p><h3>Check your location</h3><p>Request a one-time location from this device. Your browser will ask for permission.</p><button class="primary-button full-button" data-action="locate-me"><span>⌖</span> Use my current location</button><button class="secondary-button full-button" data-action="share-location"><span>↗</span> Share location</button><p class="privacy-note"><span>♢</span> Location is only shared when you explicitly choose to share it.</p><p class="inline-feedback" id="location-feedback" role="status" aria-live="polite"></p></article>
+                <article class="card recipient-card"><p class="eyebrow">SHARE WITH</p><h3>Your trusted circle</h3><p>Share a one-time pin with someone you trust.</p><div id="map-contact-list"></div><button class="text-action" data-navigate="contacts">Edit trusted contacts <span>↗</span></button></article>
+              </aside>
+            </div>
+          </section>
+
+          <section class="view" data-view="assistant" aria-labelledby="assistant-heading">
+            <div class="page-heading"><div><p class="eyebrow">HERE TO HELP</p><h1 id="assistant-heading">Safety assistant</h1><p class="page-subtitle">Practical suggestions for everyday safety.</p></div><span class="assistant-demo-tag"><span></span> Demo assistant</span></div>
+            <div class="assistant-layout card">
+              <div class="chat-topline"><span class="assistant-avatar">✳</span><span><strong>Guardian Guide</strong><small><i></i> Ready to help · scripted demo</small></span><button class="icon-button chat-reset" data-action="reset-chat" aria-label="Reset conversation">↻</button></div>
+              <div class="chat-messages" id="chat-messages" aria-live="polite">
+                <div class="chat-day-divider"><span>TODAY</span></div>
+                <div class="message-row assistant-message"><span class="assistant-avatar tiny">✳</span><div class="message-content"><div class="message-bubble">Hi Sanjay — I can offer practical safety suggestions. What’s on your mind?</div><small>Guardian Guide · demo</small></div></div>
+              </div>
+              <div class="suggested-prompts" id="suggested-prompts"><span>TRY ASKING</span><button data-prompt="I feel unsafe walking home.">I feel unsafe walking home</button><button data-prompt="What should I do during an emergency?">What to do in an emergency?</button><button data-prompt="How do I share my location?">How do I share my location?</button></div>
+              <form class="chat-compose" id="chat-form"><label class="sr-only" for="chat-input">Message the safety assistant</label><input id="chat-input" type="text" placeholder="Ask a safety question..." autocomplete="off" maxlength="400"><button type="submit" aria-label="Send message"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4 20-7ZM22 2 11 13"/></svg></button></form>
+              <p class="assistant-disclaimer">Demo assistant responses are scripted, not AI or emergency advice. If you’re in immediate danger, contact local emergency services.</p>
+            </div>
+          </section>
+
+          <section class="view" data-view="contacts" aria-labelledby="contacts-heading">
+            <div class="page-heading"><div><p class="eyebrow">YOUR CIRCLE</p><h1 id="contacts-heading">Trusted contacts</h1><p class="page-subtitle">People you choose to keep close.</p></div><button class="primary-button add-contact-button" data-action="add-contact"><span>＋</span> Add contact</button></div>
+            <div class="contact-disclaimer"><span>ⓘ</span><span><strong>Demo contacts</strong> are saved in this browser only. Calling and alerting are not connected.</span></div>
+            <div class="contacts-grid" id="contacts-grid"></div>
+          </section>
+
+          <section class="view" data-view="nearby" aria-labelledby="nearby-heading">
+            <div class="page-heading"><div><p class="eyebrow">LOCAL RESOURCES</p><h1 id="nearby-heading">Nearby help</h1><p class="page-subtitle">Explore sample listings around the demo location.</p></div><button class="secondary-button" data-navigate="map"><span>⌖</span> View map</button></div>
+            <div class="nearby-banner"><span class="nearby-banner-icon">!</span><p><strong>Demonstration directory</strong><br>These sample listings are not verified or live. Always confirm details and call local emergency services in an emergency.</p></div>
+            <div class="filter-row" role="group" aria-label="Filter nearby help"><button class="filter-chip selected" data-filter="all">All places</button><button class="filter-chip" data-filter="hospital">Hospitals</button><button class="filter-chip" data-filter="police">Police</button><button class="filter-chip" data-filter="pharmacy">Pharmacies</button><button class="filter-chip" data-filter="emergency">Emergency services</button></div>
+            <div class="nearby-layout"><div class="nearby-list" id="nearby-list"></div><article class="card nearby-map-card"><div class="nearby-map-art"><div class="nearby-street street-a"></div><div class="nearby-street street-b"></div><div class="nearby-street street-c"></div><span class="nearby-marker marker-hospital">✚</span><span class="nearby-marker marker-police">✦</span><span class="nearby-marker marker-pharmacy">＋</span><span class="nearby-demo-caption">Illustrative map · not to scale</span></div><p class="nearby-map-note"><span class="status-dot muted-dot"></span> Demo location · not live search</p></article></div>
+          </section>
+
+          <section class="view" data-view="profile" aria-labelledby="profile-heading">
+            <div class="page-heading"><div><p class="eyebrow">YOUR ACCOUNT</p><h1 id="profile-heading">Profile & settings</h1><p class="page-subtitle">Manage your preferences and privacy.</p></div><span class="demo-top-label"><span></span> Demo account</span></div>
+            <div class="profile-layout">
+              <article class="card profile-card"><div class="profile-identity"><span class="profile-avatar">SV</span><span><strong>Sanjay Verma</strong><small>sanjay.demo@example.com</small></span><span class="demo-account-tag">SAMPLE</span></div><div class="profile-info-row"><span>Full name</span><strong>Sanjay Verma</strong></div><div class="profile-info-row"><span>Email</span><strong>sanjay.demo@example.com</strong></div><div class="profile-info-row"><span>Account type</span><strong>Recruiter demo</strong></div><button class="secondary-button full-button" data-action="edit-profile">Edit profile</button></article>
+              <article class="card settings-card"><p class="eyebrow">APP PREFERENCES</p><h3>Settings</h3><div class="setting-row"><span class="setting-icon blue-icon">⌖</span><span><strong>Location permission</strong><small id="permission-setting-status">Not requested · on-device only</small></span><button class="text-action" data-action="locate-me">Manage <span>↗</span></button></div><div class="setting-row"><span class="setting-icon violet-icon">♧</span><span><strong>Safety notifications</strong><small>Demo preference · no alerts sent</small></span><button class="switch" role="switch" aria-checked="true" data-toggle="notifications" aria-label="Toggle safety notifications"><span></span></button></div><div class="setting-row"><span class="setting-icon teal-icon">◇</span><span><strong>Privacy controls</strong><small>Sharing is always user-initiated</small></span><button class="text-action" data-action="privacy-info">Details <span>↗</span></button></div><button class="secondary-button logout-button" data-action="logout">Sign out of demo <span>↗</span></button></article>
+              <article class="card profile-contacts"><div class="card-heading"><div><p class="eyebrow">YOUR CIRCLE</p><h3>Emergency contacts</h3></div><button class="text-action" data-navigate="contacts">Manage <span>↗</span></button></div><div id="profile-contact-list"></div></article>
+            </div>
+          </section>
+
+          <section class="view" data-view="auth" aria-labelledby="auth-heading">
+            <div class="auth-layout">
+              <div class="auth-brand-panel"><a class="brand" href="#home" data-navigate="home"><span class="brand-mark"><svg viewBox="0 0 32 32"><path d="M16 3 27 7v8c0 7.1-4.6 12.2-11 14C9.6 27.2 5 22.1 5 15V7l11-4Z"/><path d="m11.5 15.7 3 3 6.2-6.2"/></svg></span><span class="brand-name">guardian<span> x</span></span></a><span class="auth-orbit orbit-one"></span><span class="auth-orbit orbit-two"></span><div><p class="eyebrow">YOUR SAFETY. OUR PRIORITY.</p><h2>Feel safer,<br>wherever life<br><span>takes you.</span></h2><p>Thoughtful tools for the moments that matter.</p></div><span class="auth-brand-foot">GUARDIAN X · RECRUITER DEMO</span></div>
+              <div class="auth-form-panel"><div class="auth-mobile-brand"><span class="brand-mark small"><svg viewBox="0 0 32 32"><path d="M16 3 27 7v8c0 7.1-4.6 12.2-11 14C9.6 27.2 5 22.1 5 15V7l11-4Z"/><path d="m11.5 15.7 3 3 6.2-6.2"/></svg></span><span class="brand-name">guardian<span> x</span></span></div><span class="demo-top-label"><span></span> Demo account</span><p class="eyebrow">WELCOME BACK</p><h1 id="auth-heading">Sign in</h1><p class="auth-subtitle">Sign in to your Guardian X account.</p>
+                <div class="auth-tabs" role="tablist"><button class="auth-tab active" data-auth-mode="login" role="tab" aria-selected="true">Sign in</button><button class="auth-tab" data-auth-mode="register" role="tab" aria-selected="false">Create account</button></div>
+                <form id="auth-form" class="auth-form"><label for="auth-name" id="auth-name-label" hidden>Full name</label><input id="auth-name" name="name" type="text" placeholder="Your full name" autocomplete="name" hidden><label for="auth-email">Email address</label><input id="auth-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required><div class="password-label-row"><label for="auth-password">Password</label><button type="button" class="text-action" data-action="forgot-password">Forgot password?</button></div><div class="password-field"><input id="auth-password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" minlength="6" required><button type="button" data-action="toggle-password" aria-label="Show password">◉</button></div><p class="inline-feedback auth-feedback" id="auth-feedback" role="status" aria-live="polite"></p><button class="primary-button full-button auth-submit" type="submit">Sign in</button></form>
+                <div class="auth-divider"><span></span> OR <span></span></div><button class="google-button" data-action="google-signin"><span class="google-g">G</span> Continue with Google</button><button class="demo-login-button" data-action="continue-demo">Explore demo without signing in <span>→</span></button><p class="auth-legal">Authentication is a UI demo. No account is created and no credentials are sent.</p></div>
+            </div>
+          </section>
+        </div>
+
+        <nav class="bottom-nav" aria-label="Bottom navigation">
+          <button class="bottom-nav-link active" data-navigate="home"><span>⌂</span><small>Home</small></button>
+          <button class="bottom-nav-link" data-navigate="map"><span>⌖</span><small>Map</small></button>
+          <button class="bottom-nav-link" data-navigate="assistant"><span>✳</span><small>Assistant</small></button>
+          <button class="bottom-nav-link" data-navigate="profile"><span>◉</span><small>Profile</small></button>
+        </nav>
+      </main>
+    </div>
+
+    <dialog id="contact-dialog" class="app-dialog">
+      <form method="dialog" class="dialog-close-form"><button class="dialog-close" aria-label="Close dialog">×</button></form>
+      <div class="dialog-content"><p class="eyebrow" id="contact-dialog-eyebrow">YOUR CIRCLE</p><h2 id="contact-dialog-title">Add a trusted contact</h2><p class="dialog-description">Contact details stay in this browser in demo mode.</p>
+        <form id="contact-form" class="dialog-form"><input type="hidden" id="contact-id"><label for="contact-name">Name</label><input id="contact-name" required maxlength="60" placeholder="e.g. Alex Morgan"><label for="contact-relationship">Relationship</label><input id="contact-relationship" required maxlength="40" placeholder="e.g. Friend"><label for="contact-phone">Phone number</label><input id="contact-phone" required maxlength="32" placeholder="e.g. +1 555 0100"><label class="checkbox-label"><input id="contact-primary" type="checkbox"> Mark as primary contact</label><p class="inline-feedback" id="contact-feedback" role="status"></p><div class="dialog-actions"><button type="button" class="secondary-button" data-action="close-contact-dialog">Cancel</button><button type="submit" class="primary-button">Save contact</button></div></form>
+      </div>
+    </dialog>
+
+    <dialog id="notice-dialog" class="app-dialog notice-dialog">
+      <form method="dialog" class="dialog-close-form"><button class="dialog-close" aria-label="Close dialog">×</button></form>
+      <div class="dialog-content"><span class="notice-symbol" id="notice-symbol">i</span><p class="eyebrow" id="notice-eyebrow">GUARDIAN X</p><h2 id="notice-title">Demo mode</h2><p class="dialog-description" id="notice-message"></p><button class="primary-button full-button" data-action="close-notice">Got it</button></div>
+    </dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
